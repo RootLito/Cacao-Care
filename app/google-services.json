@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "624741845203",
+    "project_id": "cacao-care",
+    "storage_bucket": "cacao-care.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624741845203:android:7544e47fe1f4904da5ec26",
+        "android_client_info": {
+          "package_name": "com.example.bulak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhLNpzPcP_f6SpmrhmVWjizhlJoNwi218"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624741845203:android:34dfda7aa886d350a5ec26",
+        "android_client_info": {
+          "package_name": "com.gab.cacao"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhLNpzPcP_f6SpmrhmVWjizhlJoNwi218"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

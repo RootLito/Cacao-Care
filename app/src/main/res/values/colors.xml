@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#60301f</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="status_bar_color">#60301f</color>
+    <color name="green">#2c9c60</color>
+    <color name="red">#be2525</color>
+</resources>
