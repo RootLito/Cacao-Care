@@ -53,11 +53,6 @@
             android:orientation="horizontal">
 
             <ImageView
-                android:layout_width="32dp"
-                android:layout_height="32dp"
-                android:layout_gravity="center_vertical"
-                android:src="@drawable/baseline_notifications_24"/>
-            <ImageView
                 android:id="@+id/lougout"
                 android:layout_width="32dp"
                 android:layout_height="32dp"
@@ -66,4 +61,143 @@
                 android:src="@drawable/logout"/>
         </LinearLayout>
     </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingHorizontal="24dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/user"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Schedule"
+                android:layout_marginTop="12dp"
+                android:textColor="#2c9c60"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12dp"
+                android:layout_marginBottom="10dp"
+                android:text="Notification reminder will show 3 times in a scheduled month"/>
+
+            <LinearLayout
+                android:id="@+id/pruningContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/card_gray" />
+
+            <LinearLayout
+                android:id="@+id/weedingContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="@drawable/card_gray" />
+
+            <Button
+                android:id="@+id/notif"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:text="Check Notification"
+                android:layout_marginTop="12dp"
+                android:padding="16dp"
+                android:textColor="#ffffff"
+                android:textAllCaps="false"
+                android:background="@drawable/button"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Benifits of Pruning"
+                android:textColor="#2c9c60"
+                android:textSize="20sp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"
+                android:textStyle="bold"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="Pruning allows more light to enter the field and increases air flow which could reduce the risk of disease such as black pod and witches broom."/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="Pruning also allows more nutrients to be available for more flowers and
+therefore increases fruit yields"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Procedures and Important Notice"
+                android:textColor="#2c9c60"
+                android:textSize="20sp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"
+                android:textStyle="bold"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="Pruning should begin after the first year of planting. This should be done to
+remove dead branches and weaker stems when there is more than one stem."/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="Make a clean cut on stumps that were left from earlier pruning and where
+decay could enter the trunk a drain should be made into the trunk downwards."/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="Using sharp clean cutlass, chop off chuppon (low branches), branches with
+witches broom, curved branches, dry and stumps remains. After pruning each
+tree remember to sanitize tools before moving to another tree."/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="When cutting off chuppon make your cut away from trunk and cut at a 45
+degree angle so that water will run off, then dress with tar."/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="A heavy pruning is done just before the rainy season begins and one pruning
+per crop."/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="Farmers should prune tree to height at which they can harvest crop, 15-20ft
+accepted."/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="Never prune while the tree is in bloom."/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="Do not remove more than ¼ of tree."/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="Farmers should prune every 2-3 months depending on the growth."/>
+        </LinearLayout>
+    </ScrollView>
 </LinearLayout>

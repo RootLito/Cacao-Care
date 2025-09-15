@@ -13,11 +13,7 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.firestore.FirebaseFirestore;
@@ -42,7 +38,6 @@ public class FarmInfo extends AppCompatActivity {
         container = findViewById(R.id.farmers_container);
 
         fetchFarmsWithFarmers();
-
 
         logout = findViewById(R.id.lougout);
         logout.setOnClickListener(v -> {
@@ -85,10 +80,22 @@ public class FarmInfo extends AppCompatActivity {
                         String firstBloom = farmDoc.getString("firstBloom");
                         String landArea = farmDoc.getString("landArea");
                         String maturity = farmDoc.getString("maturity");
-                        Long totalTreesLong = farmDoc.getLong("totalTrees");
-                        int totalTrees = totalTreesLong != null ? totalTreesLong.intValue() : 0;
+
+                        // Safe handling for totalTrees field:
+                        Object totalTreesObj = farmDoc.get("totalTrees");
+                        int totalTrees = 0;
+                        if (totalTreesObj instanceof Number) {
+                            totalTrees = ((Number) totalTreesObj).intValue();
+                        } else if (totalTreesObj instanceof String) {
+                            try {
+                                totalTrees = Integer.parseInt((String) totalTreesObj);
+                            } catch (NumberFormatException e) {
+                                totalTrees = 0; // default fallback
+                            }
+                        } // else keep 0
 
                         String farmerId = farmDoc.getId();  // or use farmDoc.getString("farmerId");
+                        int totalTreesFinal = totalTrees;
 
                         db.collection("users").document(farmerId)
                                 .get()
@@ -106,7 +113,7 @@ public class FarmInfo extends AppCompatActivity {
                                     String farmDetails = "First Bloom: " + (firstBloom != null ? firstBloom : "N/A") + "\n" +
                                             "Land Area: " + (landArea != null ? landArea : "N/A") + "\n" +
                                             "Maturity: " + (maturity != null ? maturity : "N/A") + "\n" +
-                                            "Total Trees: " + totalTrees;
+                                            "Total Trees: " + totalTreesFinal;
 
                                     tvFarmDetails.setText(farmDetails);
 
